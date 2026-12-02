@@ -86,7 +86,7 @@ I constantly strive to expand my knowledge of modern technologies, cloud infrast
 ![NPX](https://img.shields.io/badge/NPX-000000?style=for-the-badge&logo=npm&logoColor=white)
 ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
+![Turborepo](https://img.shields.io/badge/Turborepo-000000?style=for-the-badge&logo=turborepo&logoColor=white)
 
 ## 🏗️ Deployment & DevOps Experience
 
